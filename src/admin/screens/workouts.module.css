@@ -1,0 +1,35 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.row :global(.glassInner) {
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  font-weight: 1000;
+  letter-spacing: -0.2px;
+}
+
+.sub {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.right {
+  display: flex;
+  gap: 10px;
+}
+

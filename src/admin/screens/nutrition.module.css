@@ -1,0 +1,207 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-16);
+}
+
+.mealsCard :global(.glassInner),
+.suppCard :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.mealList {
+  display: grid;
+  gap: 10px;
+}
+
+.mealRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.mealTitle {
+  font-weight: 950;
+}
+
+.mealSub {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.mealRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.linkBtn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+.linkBtn:hover {
+  color: var(--textPrimary);
+}
+
+.suppList {
+  display: grid;
+  gap: 12px;
+}
+
+.suppRow {
+  padding: 12px;
+  border-radius: var(--radiusLg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.suppGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.8fr 1fr;
+  gap: 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.deleteBtn {
+  margin-top: 12px;
+  border: 1px solid rgba(255, 77, 109, 0.25);
+  background: rgba(255, 77, 109, 0.08);
+  color: rgba(255, 255, 255, 0.92);
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.suppActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--textMuted);
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.textBtn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.mealsEditorTitle {
+  font-weight: 1000;
+  margin-top: 8px;
+}
+
+.mealsEditor {
+  display: grid;
+  gap: 12px;
+}
+
+.mealEditCard {
+  border-radius: var(--radiusLg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+}
+
+.mealEditTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.iconBtn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.mealEditGrid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 0.6fr;
+  gap: 10px;
+}
+
+.items {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.itemRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.addBtn,
+.addMealBtn {
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--textSecondary);
+  border-radius: 14px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .suppGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+

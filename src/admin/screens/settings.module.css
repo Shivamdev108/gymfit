@@ -1,0 +1,187 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+
+.card :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.kv {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 10px 14px;
+}
+
+.k {
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.v {
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+
+.form {
+  margin-top: 10px;
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--textMuted);
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.hoursGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.toggles {
+  margin-top: 10px;
+  display: grid;
+  gap: 12px;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.toggleMeta {
+  min-width: 0;
+}
+
+.toggleLabel {
+  font-weight: 950;
+}
+
+.toggleDesc {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.toggleBtn {
+  width: 52px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  position: relative;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.toggleKnob {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  transition: left 160ms ease, background 160ms ease;
+}
+
+.toggleOn {
+  border-color: rgba(0, 245, 160, 0.25);
+  background: rgba(0, 245, 160, 0.10);
+}
+
+.toggleOn .toggleKnob {
+  left: 24px;
+  background: rgba(0, 245, 160, 0.95);
+}
+
+.toggleOff {
+  border-color: rgba(255, 255, 255, 0.10);
+}
+
+.staffList {
+  margin-top: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.staffRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.staffName {
+  font-weight: 950;
+}
+
+.staffSub {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.staffRight {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (min-width: 1100px) {
+  .hoursGrid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+

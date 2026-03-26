@@ -1,0 +1,28 @@
+.wrap {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-16);
+  margin-bottom: var(--space-16);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 0.2px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--textMuted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+

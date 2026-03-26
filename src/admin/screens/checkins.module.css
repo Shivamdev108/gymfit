@@ -1,0 +1,149 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: start;
+}
+
+.qrCard :global(.glassInner),
+.manualCard :global(.glassInner),
+.recentCard :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.qrWrap {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.qrFrame {
+  padding: 10px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.22);
+  box-shadow: 0 0 0 6px rgba(255, 122, 24, 0.08);
+}
+
+.qrMeta {
+  min-width: 0;
+}
+
+.qrTitle {
+  font-weight: 1000;
+  letter-spacing: -0.3px;
+  font-size: 16px;
+}
+
+.qrSub {
+  margin-top: 8px;
+  color: var(--textMuted);
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.qrHint {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--textSecondary);
+  font-weight: 850;
+}
+
+.manualForm {
+  display: grid;
+  gap: 12px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--textMuted);
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.input {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.preview {
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.previewOk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.previewText {
+  color: var(--textSecondary);
+  font-weight: 850;
+}
+
+.previewEmpty {
+  color: var(--textMuted);
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.rowTitle {
+  font-weight: 950;
+}
+
+.rowSub {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .qrWrap {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+}
+

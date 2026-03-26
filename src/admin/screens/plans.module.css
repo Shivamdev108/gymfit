@@ -1,0 +1,202 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.catalogGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-16);
+}
+
+.planCard :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.planTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.planName {
+  font-weight: 1000;
+  letter-spacing: -0.2px;
+  font-size: 16px;
+}
+
+.planPrice {
+  margin-top: 8px;
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+
+.perks {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.perkItem {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--textSecondary);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.perkDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--primaryGradient);
+  box-shadow: 0 0 0 4px rgba(255, 122, 24, 0.1);
+  flex: 0 0 auto;
+}
+
+.cardActions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.linkBtn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+
+.linkBtn:hover {
+  color: var(--textPrimary);
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.compareCol {
+  border-radius: var(--radiusLg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+}
+
+.compareHeader {
+  padding: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+}
+
+.compareName {
+  font-weight: 1000;
+}
+
+.comparePrice {
+  margin-top: 8px;
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+
+.compareChip {
+  margin-top: 12px;
+}
+
+.compareBody {
+  padding: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.compareRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--textSecondary);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--textMuted);
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+.perksEditor {
+  display: grid;
+  gap: 10px;
+}
+
+.perkEditRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.iconBtn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.addBtn {
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--textSecondary);
+  border-radius: 14px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.textBtn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+@media (max-width: 1100px) {
+  .catalogGrid {
+    grid-template-columns: 1fr;
+  }
+  .compare {
+    grid-template-columns: 1fr;
+  }
+}
+

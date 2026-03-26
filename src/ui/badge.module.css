@@ -1,0 +1,38 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.25px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: var(--blur);
+}
+
+.success {
+  color: rgba(41, 255, 138, 0.95);
+  border-color: rgba(41, 255, 138, 0.25);
+  box-shadow: 0 0 0 3px rgba(41, 255, 138, 0.08) inset;
+}
+
+.warning {
+  color: rgba(255, 204, 65, 0.95);
+  border-color: rgba(255, 204, 65, 0.25);
+  box-shadow: 0 0 0 3px rgba(255, 204, 65, 0.08) inset;
+}
+
+.danger {
+  color: rgba(255, 77, 109, 0.95);
+  border-color: rgba(255, 77, 109, 0.25);
+  box-shadow: 0 0 0 3px rgba(255, 77, 109, 0.08) inset;
+}
+
+.info {
+  color: rgba(42, 233, 255, 0.95);
+  border-color: rgba(42, 233, 255, 0.25);
+  box-shadow: 0 0 0 3px rgba(42, 233, 255, 0.08) inset;
+}
+

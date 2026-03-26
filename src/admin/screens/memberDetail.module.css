@@ -1,0 +1,200 @@
+.page {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.linkBtn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: var(--textSecondary);
+  font-weight: 900;
+}
+.linkBtn:hover {
+  color: var(--textPrimary);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-16);
+  grid-template-columns: 1fr;
+}
+
+.profile :global(.glassInner),
+.subCard :global(.glassInner),
+.logCard :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.profile {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.avatarWrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.04);
+  flex: 0 0 auto;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.profileMeta {
+  min-width: 0;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 1000;
+  letter-spacing: -0.35px;
+}
+
+.contact {
+  margin-top: 8px;
+  color: var(--textMuted);
+  font-weight: 800;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dot {
+  opacity: 0.6;
+}
+
+.badges {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.subMeta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.subItem {
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+}
+
+.k {
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.v {
+  margin-top: 10px;
+  font-weight: 950;
+  color: var(--textSecondary);
+}
+
+.actionRow {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logList {
+  display: grid;
+  gap: 10px;
+}
+
+.logRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.logTitle {
+  font-weight: 950;
+}
+
+.logSub {
+  margin-top: 6px;
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.empty {
+  color: var(--textSecondary);
+  font-weight: 850;
+  padding: 12px;
+}
+
+.textBtn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.modalText {
+  color: var(--textSecondary);
+  line-height: 1.5;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--textMuted);
+  font-weight: 900;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(0, 0, 0, 0.18);
+  outline: none;
+}
+
+@media (min-width: 1100px) {
+  .grid {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+  }
+  .logCard {
+    grid-column: 1 / -1;
+  }
+}
+

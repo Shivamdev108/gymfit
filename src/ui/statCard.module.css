@@ -1,0 +1,53 @@
+.card {
+  padding: 0;
+}
+
+.card :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.label {
+  color: var(--textMuted);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+}
+
+.value {
+  margin-top: 10px;
+  font-size: 26px;
+  font-weight: 950;
+  letter-spacing: -0.3px;
+}
+
+.delta {
+  margin-top: 10px;
+  color: var(--textSecondary);
+  font-size: 13px;
+}
+
+.primary {
+  box-shadow: 0 0 0 1px rgba(255, 122, 24, 0.12), var(--shadow);
+}
+.gold {
+  box-shadow: 0 0 0 1px rgba(255, 209, 110, 0.12), var(--shadow);
+}
+.blue {
+  box-shadow: 0 0 0 1px rgba(42, 233, 255, 0.12), var(--shadow);
+}
+.green {
+  box-shadow: 0 0 0 1px rgba(0, 245, 160, 0.12), var(--shadow);
+}
+
+.right {
+  opacity: 0.9;
+}
+

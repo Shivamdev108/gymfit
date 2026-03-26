@@ -1,13 +1,85 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+  /* AppColors equivalents */
+  --bgDark: #070910;
+  --bgSurface: rgba(14, 18, 32, 0.7);
+  --bgCard: rgba(18, 24, 44, 0.55);
+  --bgElevated: rgba(22, 30, 56, 0.72);
+
+  --textPrimary: rgba(255, 255, 255, 0.96);
+  --textSecondary: rgba(255, 255, 255, 0.78);
+  --textMuted: rgba(255, 255, 255, 0.55);
+
+  --primaryGradient: linear-gradient(135deg, #ff7a18, #ff2f5e);
+  --goldGradient: linear-gradient(135deg, #ffd36e, #ffb100);
+  --blueGradient: linear-gradient(135deg, #2ae9ff, #2f6bff);
+  --greenGradient: linear-gradient(135deg, #00f5a0, #00d9f5);
+
+  --success: #29ff8a;
+  --warning: #ffcc41;
+  --danger: #ff4d6d;
+  --info: #2ae9ff;
+
+  --ring: rgba(42, 233, 255, 0.25);
+  --border: rgba(255, 255, 255, 0.10);
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  --blur: blur(14px);
+  --radiusLg: 18px;
+  --radiusMd: 14px;
+
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial,
+    'Apple Color Emoji', 'Segoe UI Emoji';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--textPrimary);
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(255, 122, 24, 0.25), transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, rgba(47, 107, 255, 0.25), transparent 60%),
+    radial-gradient(800px 500px at 50% 120%, rgba(0, 245, 160, 0.18), transparent 55%),
+    var(--bgDark);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: rgba(255, 122, 24, 0.35);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

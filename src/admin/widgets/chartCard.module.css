@@ -1,0 +1,8 @@
+.card :global(.glassInner) {
+  padding: var(--space-16);
+}
+
+.body {
+  height: 280px;
+}
+
